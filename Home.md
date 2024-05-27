@@ -10,7 +10,7 @@ This is a clone of the Fanatics website. The following technologies were used to
 ## [Features List](https://github.com/ckang021/fanswap/wiki/Features-List-%F0%9F%93%8B) 📋
 A detailed list of all the features and functionalities.
 
-## [Database Schema]() 📊
+## [Database Schema](https://github.com/ckang021/fanswap/wiki/Database-Schema-%F0%9F%93%8A) 📊
 A schema of our entire database and all tables.
 
 ## [User Stories]() 📚
