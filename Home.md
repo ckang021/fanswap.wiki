@@ -16,6 +16,6 @@ A schema of our entire database and all tables.
 ## [User Stories]() 📚
 A rundown of the user experience on Welp.
 
-## [Basic Wireframt]() 🖼️
+## [Basic Wireframe]() 🖼️
 Wireframe for the basic structure and layout for the application.
 
