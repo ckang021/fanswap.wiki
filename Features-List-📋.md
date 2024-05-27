@@ -14,6 +14,8 @@ The following includes the 2 main CRUD Features: Products and Reviews, along wit
 * Users can add their products.
 * Users can update their product information.
 * Users can delete their products.
+* Users can view all images on a product.
+* Users can add an image to their product upon the creation of a product.
 
 ## Reviews (CRUD) ⭐️
 * Users can view all reviews on a product, theirs, and other users.
@@ -21,12 +23,13 @@ The following includes the 2 main CRUD Features: Products and Reviews, along wit
 * Users can update their reviews on a product.
 * Users can delete their reviews from a product.
 
-## Images(CR) 📸
-* Users can view all images on a product.
-* Users can add an image to their product upon the creation of a product.
-
 # Future Features 🔮
 Here are some future features that will be implemented...
+
+## Favorite Products - Bonus (CRD)
+* Users can add or create a favorite product list.
+* Users can see their favorite list.
+* Users can delete any of the products on the list. 
 
 ## Search/Filter - Bonus 🔎
 * Users can search or filter by product name, category, and average rating.
