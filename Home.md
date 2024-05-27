@@ -13,7 +13,7 @@ A detailed list of all the features and functionalities.
 ## [Database Schema]() 📊
 A schema of our entire database and all tables.
 
-## [User Stories]) 📚
+## [User Stories]() 📚
 A rundown of the user experience on Welp.
 
 ## [Backend-API Routes ]() 🚙
