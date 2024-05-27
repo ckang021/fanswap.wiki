@@ -6,7 +6,6 @@
 ## `users`
 
 | column name      | data type    | details                   |
-
 |------------------|--------------|---------------------------|
 | id               | integer      | not null, primary key     |
 | first_name       | string (30)  | not null                  |
