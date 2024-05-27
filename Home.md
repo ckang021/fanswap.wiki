@@ -1,5 +1,6 @@
 # Welcome to the `Fanswap` wiki! 👨‍💻
 This is a clone of the Fanatics website. The following technologies were used to create this clone:
+
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
