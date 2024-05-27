@@ -16,9 +16,6 @@ A schema of our entire database and all tables.
 ## [User Stories]() 📚
 A rundown of the user experience on Welp.
 
-## [Backend-API Routes ]() 🚙
-All of our backend endpoints.
-
-## [Frontend Routes]() 🚗
-All of our frontend endpoints.
+## [Basic Wireframt]() 🖼️
+Wireframe for the basic structure and layout for the application.
 
