@@ -29,7 +29,7 @@ The following includes the 2 main CRUD Features: Products and Reviews, along wit
 Here are some future features that will be implemented...
 
 ## Search/Filter - Bonus 🔎
-* Users can search by product name, review, category, and average rating.
+* Users can search or filter by product name, category, and average rating.
 * Users can view the results of their search.
 
 ## Shopping Cart - Bonus (CRUD) 🛒
