@@ -16,6 +16,6 @@ A schema of our entire database and all tables.
 ## [User Stories](https://github.com/ckang021/fanswap/wiki/User-Stories-%F0%9F%93%9A) 📚
 A rundown of the user experience on Welp.
 
-## [Basic Wireframe]() 🖼️
+## [Basic Wireframe](https://github.com/ckang021/fanswap/wiki/Wireframes-%F0%9F%96%BC%EF%B8%8F) 🖼️
 Wireframe for the basic structure and layout for the application.
 
