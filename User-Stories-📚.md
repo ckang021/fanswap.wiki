@@ -111,10 +111,3 @@
 * If I am not the owner of this product listing, I will not have any access to edit the product details page.
  * Route: `/:product_id`
 
-### Remove Images
-* Logged-in users who own the product can remove any images that may seem uncorrelated to that product.
-* If I am the owner of the product listing, I should be able to see a edit product button.
-* In doing so, I can see the images that are already uploaded and would just need to delete them. 
-* Once I click done, the images I deleted should be gone on the product detials page.
- * Route: `/:product_id/image_id`
-
