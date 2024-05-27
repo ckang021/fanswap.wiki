@@ -13,7 +13,7 @@ A detailed list of all the features and functionalities.
 ## [Database Schema](https://github.com/ckang021/fanswap/wiki/Database-Schema-%F0%9F%93%8A) 📊
 A schema of our entire database and all tables.
 
-## [User Stories]() 📚
+## [User Stories](https://github.com/ckang021/fanswap/wiki/User-Stories-%F0%9F%93%9A) 📚
 A rundown of the user experience on Welp.
 
 ## [Basic Wireframe]() 🖼️
