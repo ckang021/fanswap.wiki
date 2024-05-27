@@ -7,7 +7,7 @@ This is a clone of the Fanatics website. The following technologies were used to
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
 
-## [Features List]() 📋
+## [Features List](https://github.com/ckang021/fanswap/wiki/Features-List-%F0%9F%93%8B) 📋
 A detailed list of all the features and functionalities.
 
 ## [Database Schema]() 📊
