@@ -21,7 +21,7 @@
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
-| name           | string(20)   | not null              |
+| name           | string(200)  | not null              |
 | price          | string       | not null              |
 | description    | string(200)  | not null              |
 | preview_image  | string       | not null              |
