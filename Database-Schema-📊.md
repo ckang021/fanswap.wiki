@@ -22,7 +22,7 @@
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
 | name           | string(200)  | not null              |
-| price          | string       | not null              |
+| price          | integer      | not null              |
 | description    | string(200)  | not null              |
 | preview_image  | string       | not null              |
 | owner_id       | integer      | not null, foreign key |
